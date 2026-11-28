@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "pjs.dogbox"
+    namespace = "com.pjs.dogbox"
     compileSdk {
         version = release(37) {
             minorApiLevel = 2
@@ -15,7 +15,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "pjs.dogbox"
+        applicationId = "com.pjs.dogbox"
         minSdk = 30
         targetSdk = 37
         versionCode = 26111100

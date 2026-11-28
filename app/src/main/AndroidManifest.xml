@@ -100,9 +100,9 @@
         </intent>
     </queries>
     <permission
-        android:name="pjs.dogbox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:name="com.pjs.dogbox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
         android:protectionLevel="signature"/>
-    <uses-permission android:name="pjs.dogbox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.pjs.dogbox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
     <uses-feature android:name="android.hardware.camera.front" android:required="false"/>
     <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
     <uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
